@@ -1,0 +1,10 @@
+.stavba {
+  color: #1E8449;
+  border: 2px solid #1E8449;
+  padding: 16px;
+}
+
+.stavba img {
+  max-width: 100%;
+  height: auto;
+}
